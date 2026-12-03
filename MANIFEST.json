@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "repository": "heossihq/bee-public",
-  "generatedAt": "2026-12-03T16:20:42Z",
+  "generatedAt": "2026-12-03T16:56:36Z",
   "source": {
     "repository": "heossihq/bee",
-    "commit": "3e64bfd4e22ab2ff59f20329c7e98d80448c381e",
-    "contentDigest": "d7817645bd9cebe9a636b4c92827288ebbb0aefa720b034af5a3992520fa0e78"
+    "commit": "b0c73a14ae8838b1f7d415d91542753f5a58daa9",
+    "contentDigest": "94bacf0708dcb579081f6208ba223c15a7a333eb3b6dde11e5f76dc2602dca6a"
   },
   "packages": {
     "typescript": "1.0.164",
@@ -64,7 +64,7 @@
     },
     {
       "path": "SHA256SUMS",
-      "sha256": "ff213c1c85f70fa2d6fa76d94793f22a9f75d9fe7bc2f2158082053aadb59c6e"
+      "sha256": "b8541a5f1a09192004216d736b23291d2658f78dba389c08923bce81e19a2bc5"
     },
     {
       "path": "SUPPORT.md",
@@ -152,7 +152,7 @@
     },
     {
       "path": "mcp/README.md",
-      "sha256": "ad300748eb88fd202c0d1273aa3625cd268c43596a34c5d10b0854964e1fc9d7"
+      "sha256": "cde5662e678783df2617198028d3f4efbf4974cfe6876e1d5fbad81b32d7e8b2"
     },
     {
       "path": "mcp/configs/claude-desktop.json",
@@ -188,7 +188,7 @@
     },
     {
       "path": "sdks/python/bee_sdk/mcp.py",
-      "sha256": "1108d42a4cd7d77a877ed3602fc58af375cfb85ad2ba93c6b928afb3424ea2d0"
+      "sha256": "ceef03e739ac31a4444d1ab57bd57fce817d0ea2d17090b28893b14bca991873"
     },
     {
       "path": "sdks/python/bee_sdk/quantum_local.py",

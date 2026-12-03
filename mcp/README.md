@@ -34,7 +34,7 @@ OAuth discovery is published at `https://api.bee.heossi.com/.well-known/oauth-pr
 | `bee_chat` | Ask Bee | Use for general or specialist questions that do not require a more specific Bee tool. Returns generated text from the selected domain and model tier.… |
 | `bee_code` | Code Assistant | Use for code explanation, bug fixing, refactoring, or test generation. Returns text and proposed code; it does not read files, execute commands, or… |
 | `bee_security` | Security Assistant | Use for defensive code audits, threat models, authorized penetration-test support, or smart-contract review. Returns analysis and remediation… |
-| `bee_smith_assurance` | Smith EIC Military-Grade Assurance | Commission Smith for an evidence-first critical-systems assurance review of a customer-owned or explicitly authorized target. A Bee-operated run is… |
+| `bee_smith_assurance` | Smith EIC Critical-Systems Assurance | Commission Smith for an evidence-first critical-systems assurance review of a customer-owned or explicitly authorized target. A Bee-operated run is… |
 | `bee_research` | Research Assistant | Use to draft a NISQ-honest quantum-circuit design or critique an ML/CS paper. Returns research text or sample framework code; it does not submit QPU… |
 | `bee_verify_provenance` | Verify Agent Provenance | Use to verify a Bee agentic coding session by session_id. Returns verification status, sealed-turn count, and ML-DSA-65 (NIST FIPS 204) signature… |
 | `bee_usage` | Account & Usage | Use to inspect the authenticated caller's Bee plan and metered consumption. Returns pooled tokens, per-tier allowances, reset times, and a 24-hour or… |
