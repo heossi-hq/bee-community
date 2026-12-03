@@ -1,5 +1,11 @@
 # @heossihq/bee
 
+## 1.0.164
+
+### Patch changes
+
+- Publish the TypeScript SDK as part of the unified Bee 1.0.164 release.
+
 ## 1.0.163
 
 ### Patch changes

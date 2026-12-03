@@ -4,7 +4,7 @@ Official Python client and MCP server for **Bee: Quantum Intelligence - Speciali
 
 <!-- mcp-name: io.github.heossihq/bee-public -->
 
-SDK version: `1.0.163` - includes auditable BSIS domain-intelligence metadata, 16 governed MCP tools, readiness-aware MCP resources, typed per-call/`BEE_MODEL` selection across bee-cell through bee-swarm (access follows your key's plan), and stdio plus Streamable HTTP transports.
+SDK version: `1.0.164` - includes auditable BSIS domain-intelligence metadata, 16 governed MCP tools, readiness-aware MCP resources, typed per-call/`BEE_MODEL` selection across bee-cell through bee-swarm (access follows your key's plan), and stdio plus Streamable HTTP transports.
 
 Includes a hosted **Model Context Protocol** server: `pip install bee-sdk` then
 run `bee-mcp` (stdio) to expose Bee's 16 tools to Claude Desktop, Cursor, VS
@@ -199,7 +199,7 @@ served privately through the hosted gateway.
 
 | var | purpose |
 |---|---|
-| `BEE_API_URL` | Endpoint override. Defaults to the public gateway `https://api.bee.heossi.com/bee` (where auth + billing + metering run). Set this **only** for a self-hosted Bee Enclave or a staging environment - never the raw Modal app URL (that bypasses billing and rejects `bee_sk_` keys). |
+| `BEE_API_URL` | Endpoint override. Defaults to the public gateway `https://api.bee.heossi.com/bee` (where auth + billing + metering run). Set this **only** for the customer-scoped Bee Enclave endpoint in your deployment manifest, or a staging environment - never the raw Modal app URL (that bypasses billing and rejects `bee_sk_` keys). |
 | `BEE_API_KEY` | Customer Bearer token. Create one at [workspace.bee.heossi.com/account/api-keys](https://workspace.bee.heossi.com/account/api-keys). |
 
 ## Errors
@@ -222,7 +222,7 @@ The sync client retries 429/5xx with exponential backoff (max 4 attempts).
 ## Versioning
 
 `bee-sdk` follows the Bee API surface. Breaking API changes bump the **minor**
-version pre-1.0; the SDK is currently **1.0.163** and the API is `v1`.
+version pre-1.0; the SDK is currently **1.0.164** and the API is `v1`.
 
 ## License
 

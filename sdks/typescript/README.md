@@ -10,7 +10,7 @@ Bee exposes an **OpenAI-compatible** `/chat/completions` surface backed by a gov
 - ✅ Pure ESM, zero runtime dependencies
 - ✅ Native `fetch` (Node 18+, Deno, Bun, every browser)
 - ✅ Streaming via async iterator
-- ✅ Multimodal content (text + image_url) on Hive / Swarm / Enclave
+- ✅ Multimodal content (text + image_url) on every tier, Cell through Swarm
 - ✅ Structured errors (`BeeActionRequiredError`, `BeeAuthError`, `BeeRateLimitError`, `BeeTimeoutError`)
 
 ## Install
@@ -129,9 +129,11 @@ const { data } = await bee.models.list();
 for (const m of data) console.log(m.id);
 ```
 
-## Self-hosted Bee Enclave
+## Bee Enclave endpoint
 
-Override `baseURL` to point at your on-prem deployment:
+An Enclave engagement gives your organisation a customer-scoped endpoint, designed and
+contracted per engagement. Point `baseURL` at the URL in your deployment manifest.
+Customer-operated self-hosting and air-gapped operation are on the roadmap, not available today.
 
 ```ts
 const bee = new BeeClient({
